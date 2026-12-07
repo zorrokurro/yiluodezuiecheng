@@ -14,7 +14,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font-family: "Songti TC", "Noto Serif CJK TC", "Source Han Serif TC",
+  font-family: Georgia, "Times New Roman", "Songti TC", "Noto Serif CJK TC", "Source Han Serif TC",
                "PingFang TC", "Microsoft JhengHei", serif;
   font-size: 18px;
   line-height: 2;
